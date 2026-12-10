@@ -1,16 +1,17 @@
 {
-  "updated_at": "2026-12-11T01:30:00+03:00",
+  "updated_at": "2026-12-11T00:39:03+02:00",
   "done": [
-    "بناء 3 قوالب كافيه (minimal, cozy, modern) بنفس الهيكل",
-    "تهيئة ريبو جيت محلي وكوميت أولي (6 ملفات)"
+    "بناء 3 قوالب كافيه (minimal / cozy / modern) بنفس الهيكل: هيرو، منيو بأقسام، الأكثر طلبًا، الموقع والساعات، زر واتساب ثابت",
+    "البيانات تجريبية بالكامل واسم وهمي «كافيه النموذج» + بانر نموذج غير رسمي + noindex, nofollow",
+    "ريبو جيت محلي جاهز بكوميتين، والـ remote مضبوط على https://github.com/mMando123/cafe-templates.git"
   ],
   "links": [],
   "needs_decision": [
-    "إنشاء ريبو عام على GitHub ورفع الكود: أمر gh فشل لأن لا يوجد GitHub login (تفاعل) — محتاج حساب/توكن",
-    "نشر القوالب على Vercel: أمر vercel link بدأ في الخلفية للنتيجة غير واضحة بعد"
+    "GitHub: الـ push محتاج توكن (الجهاز مفيهوش بيانات دخول، وGitHub ما بيرضاش push مجهول). محتاج Personal Access Token أو تسجيل دخول",
+    "Vercel: CLI بيطلب تسجيل دخول (device login) قبل إنشاء أي مشروع أو نشر"
   ],
   "blocked": [
-    "إنشاء ريبو جيت هاب عام (لا مصادقة GitHub متاحة في هذه الجلسة)",
-    "نشر القوالب على Vercel (منتظر نتيجة vercel link)"
+    "رفع الكود على GitHub (GIT_TERMINAL_PROMPT=0 → fatal: could not read Username for 'https://github.com')",
+    "نشر القوالب الثلاثة على Vercel production (vercel login مطلوب)"
   ]
 }

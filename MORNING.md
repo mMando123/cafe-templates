@@ -1,30 +1,26 @@
-# مرفننج — مهمة الكافيهات الليلية (11/12/2026)
+# MORNING — قوالب الكافيهات (11/12/2026)
 
 ## اتعمل إيه
-- أُنشئ فولدر `clients/cafe-templates` بثلاث قوالب كافيه لنفس الهيكل: **minimal** و **cozy** و **modern**.
-- كل قالبcontains: هيرو، منيو بأقسام (6 أصناف)، الأكثر طلباً (3 أصناف)، الموقع والساعات، زر واتساب ثابت.
-- البيانات كلها تجريبية واسم وهمي: «كافيه النموذج». مفيش اسم كافيه حقيقي ولا صور حد تاني.
-- كل صفحة عليها بانر: «نموذج تجريبي غير رسمي — غير تابع لأي علامة تجارية حقيقية» + `<meta name="robots" content="noindex, nofollow">`.
-- `.vercelignore` يستثني: `brief.md outreach.md offer.md raw/ .env.local .vercel node_modules/`.
-- `git init` + أول كوميت (6 ملفات).
-- `status.json` و `TASKS.md` مشكلين بالشكل المطلوب.
+- 3 قوالب جاهزة في `clients/cafe-templates/`: **minimal** و **cozy** و **modern**.
+- نفس الهيكل في التلاتة: هيرو + منيو بـ6 أصناف + الأكثر طلبًا (3) + الموقع والساعات + زر واتساب ثابت.
+- بيانات تجريبية بالكامل، الاسم وهمي «كافيه النموذج»، مفيش اسم كافيه حقيقي ولا صور حد تاني.
+- كل صفحة فيها بانر «نموذج تجريبي غير رسمي — غير تابع لأي علامة تجارية حقيقية» و `<meta name="robots" content="noindex, nofollow">`.
+- `.vercelignore` بيستثني `brief.md outreach.md offer.md raw/ .env.local .vercel node_modules/`.
+- ريبو جيت محلي بكوميتين، والـ remote متظبّط على `https://github.com/mMando123/cafe-templates.git`.
 
 ## الروابط
-- مفيش روابط Veraicl بعد (النشر لسه معلق).
+- GitHub: لسه مفيش رفع (الـ push محتاج توكن).
+- Vercel: لسه مفيش نشر (الـ CLI بيطلب تسجيل دخول).
 
 ## محتاج قرار
-1. **ريبو جيت هاب عام:** أمر `gh repo create cafe-templates --public` فشل لأن لا يوجد GitHub login في هذه الجلسة (تفاعل). الكود كوميت محلياً بس مرفوعش بعيد. محتاج：
-   - إما creare الريبو يدوياً على github.com وربطه محلياً (`git remote add origin ...` + push)،
-   - أو توفير GitHub token/ login لتكمل أوتوماتيكياً.
-2. **نشر على Vercel:** `vercel link --yes --project cafe-templates-minimal` بدأ في الخلفية، والنتيجة لسه غير واضحة. لو فشل، nounpublish يدوياً من لوحة Vercel.
+1. **GitHub:** توكن Personal Access Token (صلاحية `repo`) أو أضف بيانات الدخول في Windows Credential Manager. الرفع نفسه أمر واحد: `git push -u origin HEAD`.
+2. **Vercel:** تسجيل دخول مرة واحدة بـ `npx vercel login` (بيفتح رابط device code). وبعدها هنشر التلاتة كل واحد مشروع منفصل و production.
 
-## الخطوة الجاية (الصباح)
-- إنهاء النشر للثلاث قوالب على Verona وإضافة الروابط في `status.json` ("links").
-- تحديث `TASKS.md` و `status.json` بالحالات النهائية.
-- كوميت وبوش للكود بعد كل خطوة تخلص.
+## الخطوة الجاية
+- بعد التوكن: push الريبو.
+- بعد تسجيل الدخول: `vercel link` + `vercel deploy --prod` لكل قالب، وبعدها الروابط تتحط في `status.json`.
 
-## ملاحظات
-- مفيش أي رسالة أُرسلت لأي براند أو عميل (تلزمي الممنوع).
-- مفيش مفتاح أو توكن في الريبو.
-- مفيش force push.
-- مافي ملف تمس بره فولدر المشروع.
+## ضوابط
+- مفيش أي رسالة اتبعتت لأي عميل.
+- مفيش توكن أو مفتاح في الريبو.
+- مفيش force push، ومفيش لمس لأي ملف برّه فولدر المشروع.
