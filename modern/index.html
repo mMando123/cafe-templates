@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>كافيه النموذج - modern</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Segoe UI', 'Roboto', Tahoma, Geneva, Verdana, sans-serif; direction: rtl; background: #ffffff; color: #0f172a; line-height: 1.6; }
+  .disclaimer { background: #f1f5f9; color: #475569; padding: 8px 16px; font-size: 13px; text-align: center; border-bottom: 1px solid #cbd5e1; }
+  .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 48px 0 32px; text-align: center; border-bottom: 1px solid #f8fafc; }
+  .logo { font-size: 36px; font-weight: 900; color: #0f172a; letter-spacing: -1px; text-transform: uppercase; }
+  .tagline { color: #64748b; margin-top: 10px; font-size: 17px; font-weight: 400; }
+  .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; margin-top: 32px; padding: 40px 0; }
+  .hero-img { height: 360px; background: #f1f5f9; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: #94a3b8; font-size: 12px; font-weight: 600; }
+  .hero-content h1 { font-size: 48px; margin-bottom: 20px; color: #0f172a; line-height: 1.15; }
+  .hero-content p { color: #475569; font-size: 19px; max-width: 480px; margin-bottom: 28px; line-height: 1.7; }
+  .btn { display: inline-block; background: #0f172a; color: #fff; padding: 16px 34px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px; }
+  .btn:hover { background: #1e293b; }
+  .section { padding: 64px 0; }
+  .section-header { text-align: center; margin-bottom: 36px; }
+  .section-title { font-size: 30px; font-weight: 800; color: #0f172a; margin-bottom: 12px; }
+  .section-sub { color: #64748b; font-size: 17px; }
+  .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 26px; }
+  .menu-item { background: #fff; border: 1px solid #f1f5f9; border-radius: 16px; padding: 24px; transition: all 0.2s; }
+  .menu-item:hover { border-color: #cbd5e1; box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
+  .item-img { width: 100%; height: 180px; background: #f1f5f9; border-radius: 12px; margin-bottom: 18px; display: flex; align-items: center; justify-content: center; color: #94a3b8; font-size: 11px; font-weight: 600; }
+  .item-name { font-weight: 800; font-size: 18px; margin-bottom: 8px; color: #0f172a; }
+  .item-desc { color: #64748b; font-size: 15px; margin-bottom: 16px; line-height: 1.6; }
+  .item-price { color: #0f172a; font-weight: 700; font-size: 17px; }
+  .popular { background: #f8fafc; border-radius: 24px; padding: 56px 32px; }
+  .popular-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .popular-item { background: #fff; border-radius: 16px; overflow: hidden; border: 1px solid #f1f5f9; box-shadow: 0 4px 12px rgba(0,0,0,0.04); }
+  .popular-img { height: 200px; background: #e2e8f0; display: flex; align-items: center; justify-content: center; color: #94a3b8; font-size: 11px; font-weight: 600; }
+  .popular-info { padding: 20px; }
+  .popular-name { font-weight: 800; font-size: 17px; color: #0f172a; margin-bottom: 6px; }
+  .popular-meta { color: #64748b; font-size: 14px; }
+  .location { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+  .loc-img { height: 300px; background: #f1f5f9; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: #94a3b8; font-size: 12px; font-weight: 600; }
+  .loc-details h3 { font-size: 24px; font-weight: 800; color: #0f172a; margin-bottom: 16px; }
+  .loc-details p { color: #475569; margin-bottom: 12px; font-size: 16px; line-height: 1.7; }
+  .hours { margin-top: 20px; padding-top: 20px; border-top: 1px solid #e2e8f0; }
+  .hours-row { display: flex; justify-content: space-between; color: #475569; font-size: 15px; margin-bottom: 6px; font-weight: 500; }
+  footer { padding: 40px 0; text-align: center; color: #64748b; font-size: 14px; border-top: 1px solid #f1f5f9; }
+  .whatsapp-float { position: fixed; bottom: 28px; left: 28px; background: #0f172a; color: #fff; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; text-decoration: none; box-shadow: 0 6px 16px rgba(15,23,42,0.25); z-index: 1000; transition: transform 0.2s; }
+  .whatsapp-float:hover { transform: scale(1.05); }
+  @media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-img { height: 260px; }
+    .hero-content h1 { font-size: 34px; }
+    .location { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="disclaimer">نموذج تجريبي غير رسمي — غير تابع لأي علامة تجارية حقيقية</div>
+
+<div class="container">
+  <header>
+    <div class="logo">كافيه النموذج</div>
+    <div class="tagline">قهوة مستقبلية بتقنية حديثة — الرياض</div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-img">صورة البانر</div>
+    <div class="hero-content">
+      <h1>قهوة تُصنع للدقة</h1>
+      <p>نخبة من الحبوب المختصة تُحضّر بأحدث المعدات وتقدم لك في تصميم عصري يلائم أسلوب حياتك السريع.</p>
+      <a href="https://wa.me/966500000000" class="btn">اطلب عبر واتساب</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <h2 class="section-title">القائمة</h2>
+      <p class="section-sub">مختارة بعناية لتناسب جميع الأذواق</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <div class="item-img">إسبريسو</div>
+        <div class="item-name">إسبريسو مزدوج</div>
+        <div class="item-desc">جرعة مزدوجة من البن المختص المركز مع كrema غنية.</div>
+        <div class="item-price">اسألي على واتساب</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-img">لاتيه</div>
+        <div class="item-name">لاتيه شوفان</div>
+        <div class="item-desc">إسبريسو مع حليب شوفان مبخر ورغوة ناعمة.</div>
+        <div class="item-price">اسألي على واتساب</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-img">كولد بريو</div>
+        <div class="item-name">كولد بريو نترو</div>
+        <div class="item-desc">بن بارد مُنقع لمدة 18 ساعة مع تثبيت النيتروجين.</div>
+        <div class="item-price">اسألي على واتساب</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-img">ساندويتش</div>
+        <div class="item-name">ساندويتش أفوكادو</div>
+        <div class="item-desc">خبز صيدري مع أفوكادو طازج، بيض مسلوق، وخردل Dijon.</div>
+        <div class="item-price">اسألي على واتساب</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-img">بيغزل</div>
+        <div class="item-name">بيغزل شوكولاتة</div>
+        <div class="item-desc">بيغزل طازج مغطى بصقالة شوكولاتة داكنة.</div>
+        <div class="item-price">اسألي على واتساب</div>
+      </div>
+      <div class="menu-item">
+        <div class="item-img">سمودي</div>
+        <div class="item-name">سمودي توت أحمر</div>
+        <div class="item-desc">سمودي فراولة، توت أزرق، موز، وحليب لوز.</div>
+        <div class="item-price">اسألي على واتساب</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section popular">
+    <div class="section-header">
+      <h2 class="section-title">الأكثر طلباً</h2>
+      <p class="section-sub">أكثر الأصناف شعبية بين زوارنا</p>
+    </div>
+    <div class="popular-grid">
+      <div class="popular-item">
+        <div class="popular-img">لاتيه شوفان</div>
+        <div class="popular-info">
+          <div class="popular-name">لاتيه شوفان</div>
+          <div class="popular-meta">حليب شوفان • إسبريسو • رغوة</div>
+        </div>
+      </div>
+      <div class="popular-item">
+        <div class="popular-img">كولد بريو</div>
+        <div class="popular-info">
+          <div class="popular-name">كولد بريو نترو</div>
+          <div class="popular-meta">بن بارد • نيتروجين • 18 ساعة</div>
+        </div>
+      </div>
+      <div class="popular-item">
+        <div class="popular-img">ساندويتش</div>
+        <div class="popular-info">
+          <div class="popular-name">ساندويتش أفوكادو</div>
+          <div class="popular-meta">أفوكادو • بيض • خبز صيدري</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <h2 class="section-title">الموقع والساعات</h2>
+      <p class="section-sub">زورونا في قلب حي الأعمال بالرياض</p>
+    </div>
+    <div class="location">
+      <div class="loc-img">خريطة الموقع</div>
+      <div class="loc-details">
+        <h3>الملك فهد، الرياض</h3>
+        <p>شارع الملك فهد، البرج الثاني، الدور الأرضي</p>
+        <p>الرمز البريدي: 12354</p>
+        <div class="hours">
+          <div class="hours-row"><span>الأحد - الخميس:</span> <span>7:00 ص - 10:00 م</span></div>
+          <div class="hours-row"><span>الجمعة - السبت:</span> <span>8:00 ص - 11:00 م</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 كافيه النموذج — نموذج تجريبي غير رسمي. جميع البيانات تجريبية.
+  </footer>
+</div>
+
+<a href="https://wa.me/966500000000" class="whatsapp-float" aria-label="واتساب">⚡</a>
+
+</body>
+</html>
