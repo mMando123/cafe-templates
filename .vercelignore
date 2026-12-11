@@ -3,5 +3,7 @@ outreach.md
 offer.md
 raw/
 .env.local
+.env*
 .vercel
 node_modules/
+_stock/

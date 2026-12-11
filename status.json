@@ -1,17 +1,20 @@
 {
-  "updated_at": "2026-12-11T00:39:03+02:00",
+  "updated_at": "2026-12-11T02:40:00+02:00",
   "done": [
-    "بناء 3 قوالب كافيه (minimal / cozy / modern) بنفس الهيكل: هيرو، منيو بأقسام، الأكثر طلبًا، الموقع والساعات، زر واتساب ثابت",
+    "بناء 3 قوالب كافيه (minimal / cozy / modern) بنفس الهيكل: هيرو، منيو بـ3 أقسام و9 أصناف، الأكثر طلبًا، الموقع والساعات، زر واتساب ثابت",
+    "استخدام صور كافيه حقيقية مجانية من Pexels (11 صورة لكل قالب) بدل المساحات الملونة",
+    "خطوط عربية من Google Fonts (Tajawal / Amiri+Almarai / Cairo) وتصميم RTL متجاوب",
     "البيانات تجريبية بالكامل واسم وهمي «كافيه النموذج» + بانر نموذج غير رسمي + noindex, nofollow",
-    "ريبو جيت محلي جاهز بكوميتين، والـ remote مضبوط على https://github.com/mMando123/cafe-templates.git"
+    "مراجعة محلية: مفيش تمرير أفقي على 360px (overflow=0)، كل الصور 200، Lighthouse: a11y 0.98 / best-practices 1 / SEO 1",
+    "نشر التلاتة على Vercel production في مشاريع منفصلة",
+    "إنشاء ريبو GitHub عام mMando123/cafe-templates ورفع الكود"
   ],
-  "links": [],
-  "needs_decision": [
-    "GitHub: الـ push محتاج توكن (الجهاز مفيهوش بيانات دخول، وGitHub ما بيرضاش push مجهول). محتاج Personal Access Token أو تسجيل دخول",
-    "Vercel: CLI بيطلب تسجيل دخول (device login) قبل إنشاء أي مشروع أو نشر"
+  "links": [
+    "minimal: https://cafe-templates-minimal.vercel.app",
+    "cozy: https://cafe-templates-cozy.vercel.app",
+    "modern: https://cafe-templates-modern.vercel.app",
+    "repo: https://github.com/mMando123/cafe-templates"
   ],
-  "blocked": [
-    "رفع الكود على GitHub (GIT_TERMINAL_PROMPT=0 → fatal: could not read Username for 'https://github.com')",
-    "نشر القوالب الثلاثة على Vercel production (vercel login مطلوب)"
-  ]
+  "needs_decision": [],
+  "blocked": []
 }

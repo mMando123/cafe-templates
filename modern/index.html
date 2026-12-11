@@ -4,176 +4,344 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>كافيه النموذج - modern</title>
+<title>كافيه النموذج — قالب Modern</title>
+<meta name="description" content="قالب موقع كافيه تجريبي بتصميم Modern — بيانات وصور تجريبية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body { font-family: 'Segoe UI', 'Roboto', Tahoma, Geneva, Verdana, sans-serif; direction: rtl; background: #ffffff; color: #0f172a; line-height: 1.6; }
-  .disclaimer { background: #f1f5f9; color: #475569; padding: 8px 16px; font-size: 13px; text-align: center; border-bottom: 1px solid #cbd5e1; }
-  .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
-  header { padding: 48px 0 32px; text-align: center; border-bottom: 1px solid #f8fafc; }
-  .logo { font-size: 36px; font-weight: 900; color: #0f172a; letter-spacing: -1px; text-transform: uppercase; }
-  .tagline { color: #64748b; margin-top: 10px; font-size: 17px; font-weight: 400; }
-  .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; margin-top: 32px; padding: 40px 0; }
-  .hero-img { height: 360px; background: #f1f5f9; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: #94a3b8; font-size: 12px; font-weight: 600; }
-  .hero-content h1 { font-size: 48px; margin-bottom: 20px; color: #0f172a; line-height: 1.15; }
-  .hero-content p { color: #475569; font-size: 19px; max-width: 480px; margin-bottom: 28px; line-height: 1.7; }
-  .btn { display: inline-block; background: #0f172a; color: #fff; padding: 16px 34px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 16px; }
-  .btn:hover { background: #1e293b; }
-  .section { padding: 64px 0; }
-  .section-header { text-align: center; margin-bottom: 36px; }
-  .section-title { font-size: 30px; font-weight: 800; color: #0f172a; margin-bottom: 12px; }
-  .section-sub { color: #64748b; font-size: 17px; }
-  .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 26px; }
-  .menu-item { background: #fff; border: 1px solid #f1f5f9; border-radius: 16px; padding: 24px; transition: all 0.2s; }
-  .menu-item:hover { border-color: #cbd5e1; box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
-  .item-img { width: 100%; height: 180px; background: #f1f5f9; border-radius: 12px; margin-bottom: 18px; display: flex; align-items: center; justify-content: center; color: #94a3b8; font-size: 11px; font-weight: 600; }
-  .item-name { font-weight: 800; font-size: 18px; margin-bottom: 8px; color: #0f172a; }
-  .item-desc { color: #64748b; font-size: 15px; margin-bottom: 16px; line-height: 1.6; }
-  .item-price { color: #0f172a; font-weight: 700; font-size: 17px; }
-  .popular { background: #f8fafc; border-radius: 24px; padding: 56px 32px; }
-  .popular-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
-  .popular-item { background: #fff; border-radius: 16px; overflow: hidden; border: 1px solid #f1f5f9; box-shadow: 0 4px 12px rgba(0,0,0,0.04); }
-  .popular-img { height: 200px; background: #e2e8f0; display: flex; align-items: center; justify-content: center; color: #94a3b8; font-size: 11px; font-weight: 600; }
-  .popular-info { padding: 20px; }
-  .popular-name { font-weight: 800; font-size: 17px; color: #0f172a; margin-bottom: 6px; }
-  .popular-meta { color: #64748b; font-size: 14px; }
-  .location { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
-  .loc-img { height: 300px; background: #f1f5f9; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: #94a3b8; font-size: 12px; font-weight: 600; }
-  .loc-details h3 { font-size: 24px; font-weight: 800; color: #0f172a; margin-bottom: 16px; }
-  .loc-details p { color: #475569; margin-bottom: 12px; font-size: 16px; line-height: 1.7; }
-  .hours { margin-top: 20px; padding-top: 20px; border-top: 1px solid #e2e8f0; }
-  .hours-row { display: flex; justify-content: space-between; color: #475569; font-size: 15px; margin-bottom: 6px; font-weight: 500; }
-  footer { padding: 40px 0; text-align: center; color: #64748b; font-size: 14px; border-top: 1px solid #f1f5f9; }
-  .whatsapp-float { position: fixed; bottom: 28px; left: 28px; background: #0f172a; color: #fff; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; text-decoration: none; box-shadow: 0 6px 16px rgba(15,23,42,0.25); z-index: 1000; transition: transform 0.2s; }
-  .whatsapp-float:hover { transform: scale(1.05); }
-  @media (max-width: 768px) {
-    .hero { grid-template-columns: 1fr; }
-    .hero-img { height: 260px; }
-    .hero-content h1 { font-size: 34px; }
-    .location { grid-template-columns: 1fr; }
+  :root{
+    --bg:#090c0b; --panel:#111715; --panel-2:#0d1311; --line:#1f2a26;
+    --ink:#e9f2ee; --muted:#8fa79d; --accent:#3ddc97; --accent-ink:#06231a; --max:1140px;
   }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Cairo',system-ui,sans-serif;background:var(--bg);color:var(--ink);
+       line-height:1.7;overflow-x:hidden}
+  img{display:block;max-width:100%}
+  a{text-decoration:none;color:inherit}
+  .wrap{width:min(100% - 40px,var(--max));margin-inline:auto}
+  .notice{background:var(--accent);color:var(--accent-ink);text-align:center;
+          font-size:13px;font-weight:700;padding:8px 16px}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(9,12,11,.85);
+         backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+  .brand{font-weight:900;font-size:20px;letter-spacing:-.3px}
+  .brand b{color:var(--accent)}
+  .brand small{display:block;font-size:11px;color:var(--muted);font-weight:400;line-height:1}
+  nav{display:flex;gap:24px;font-size:14px;font-weight:600}
+  nav a{color:var(--muted);transition:color .2s}
+  nav a:hover{color:var(--ink)}
+  @media(max-width:680px){nav{display:none}}
+  .pill{background:var(--accent);color:var(--accent-ink);padding:10px 20px;border-radius:999px;
+        font-weight:800;font-size:13px;transition:.2s}
+  .pill:hover{filter:brightness(1.08)}
+
+  .hero{position:relative;min-height:620px;display:flex;align-items:flex-end;isolation:isolate;
+        overflow:hidden;padding-bottom:64px}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+  .hero::after{content:"";position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(180deg,rgba(9,12,11,.72) 0%,rgba(9,12,11,.45) 45%,rgba(9,12,11,.96) 100%)}
+  .hero-inner{width:min(100% - 40px,var(--max));margin-inline:auto}
+  .tag{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;
+       padding:6px 14px;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:20px}
+  .tag i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+  .hero h1{font-size:clamp(34px,6.4vw,68px);font-weight:900;line-height:1.1;letter-spacing:-1.4px;
+           max-width:14ch}
+  .hero p{color:#cfded8;font-size:17px;max-width:52ch;margin:18px 0 30px}
+  .hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:12px;
+       font-weight:800;font-size:15px;border:1px solid var(--line);transition:.2s}
+  .btn.solid{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+  .btn.solid:hover{filter:brightness(1.08)}
+  .btn.ghost{color:var(--ink)}
+  .btn.ghost:hover{background:var(--panel)}
+
+  section{padding:70px 0}
+  .sec-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:36px}
+  h2{font-size:clamp(26px,4vw,40px);font-weight:900;letter-spacing:-.8px}
+  .sec-head p{color:var(--muted);font-size:15px;margin-top:4px}
+
+  .group{margin-bottom:48px}
+  .group h3{font-size:13px;letter-spacing:.18em;color:var(--accent);font-weight:700;
+            margin-bottom:20px;display:flex;align-items:center;gap:12px}
+  .group h3::after{content:"";height:1px;flex:1;background:var(--line)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+        display:flex;flex-direction:column;transition:.25s}
+  .card:hover{border-color:#2c3d36;transform:translateY(-3px);box-shadow:0 16px 34px rgba(0,0,0,.35)}
+  .card img{width:100%;height:190px;object-fit:cover}
+  .card .body{padding:18px 18px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .card h4{font-size:17px;font-weight:800}
+  .card p{color:var(--muted);font-size:14px;line-height:1.65}
+  .card .row{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center}
+  .price{font-size:12px;color:var(--muted)}
+  .order{font-size:13px;font-weight:800;color:var(--accent)}
+
+  .popular{background:var(--panel-2);border-block:1px solid var(--line)}
+  .pop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+  .pop{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/3;border:1px solid var(--line)}
+  .pop img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
+  .pop:hover img{transform:scale(1.06)}
+  .pop figcaption{position:absolute;inset:auto 0 0 0;padding:46px 18px 18px;font-weight:800;font-size:18px;
+      background:linear-gradient(180deg,transparent,rgba(9,12,11,.92))}
+  .pop small{display:block;font-weight:400;font-size:13px;color:#b9cdc5}
+
+  .visit-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:start}
+  .frame{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+  .frame iframe{width:100%;height:340px;border:0;display:block;filter:grayscale(.25) contrast(1.05)}
+  .info{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
+  .info h3{font-size:20px;font-weight:800;margin-bottom:8px}
+  .info p{color:var(--muted);font-size:14px}
+  .hours{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+  .hours div{display:flex;justify-content:space-between;font-size:14px;padding:7px 0}
+  .hours span{color:var(--muted)}
+  .hours strong{font-weight:700}
+
+  .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;text-align:center}
+  .stat b{display:block;font-size:24px;font-weight:900;color:var(--accent)}
+  .stat span{font-size:13px;color:var(--muted)}
+
+  footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+  .wa{position:fixed;bottom:22px;left:22px;z-index:60;width:58px;height:58px;border-radius:16px;
+      background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;
+      box-shadow:0 12px 28px rgba(61,220,151,.3);transition:.2s}
+  .wa:hover{transform:translateY(-2px)}
+  .toast{position:fixed;bottom:94px;left:22px;z-index:70;background:var(--panel);
+         border:1px solid var(--line);color:var(--ink);font-size:13px;padding:10px 16px;
+         border-radius:10px;opacity:0;pointer-events:none;transition:.3s;max-width:270px}
+  .toast.show{opacity:1}
+
+  @media(max-width:860px){
+    .hero{min-height:520px}
+    .visit-grid{grid-template-columns:1fr}
+    .frame iframe{height:280px}
+    .strip{grid-template-columns:1fr}
+    section{padding:52px 0}
+  }
+  @media(max-width:360px){.wrap{width:calc(100% - 28px)}}
 </style>
 </head>
 <body>
 
-<div class="disclaimer">نموذج تجريبي غير رسمي — غير تابع لأي علامة تجارية حقيقية</div>
+<div class="notice">نموذج تجريبي غير رسمي — غير تابع لأي علامة تجارية حقيقية</div>
 
-<div class="container">
-  <header>
-    <div class="logo">كافيه النموذج</div>
-    <div class="tagline">قهوة مستقبلية بتقنية حديثة — الرياض</div>
-  </header>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#">كافيه <b>النموذج</b><small>قالب Modern — الرياض</small></a>
+    <nav>
+      <a href="#menu">المنيو</a>
+      <a href="#popular">الأكثر طلبًا</a>
+      <a href="#visit">الموقع</a>
+    </nav>
+    <a class="pill" href="#" data-demo="wa">اطلب الآن</a>
+  </div>
+</header>
 
-  <section class="hero">
-    <div class="hero-img">صورة البانر</div>
-    <div class="hero-content">
-      <h1>قهوة تُصنع للدقة</h1>
-      <p>نخبة من الحبوب المختصة تُحضّر بأحدث المعدات وتقدم لك في تصميم عصري يلائم أسلوب حياتك السريع.</p>
-      <a href="https://wa.me/966500000000" class="btn">اطلب عبر واتساب</a>
+<section class="hero" style="padding-top:0">
+  <img src="img/hero.jpg" alt="داخل الكافيه" width="1600" height="900">
+  <div class="hero-inner">
+    <span class="tag"><i></i> بن مختص · تحضير لحظي</span>
+    <h1>قهوة تُصنع للدقة</h1>
+    <p>حبوب مختصة تُحضّر بمعدات حديثة وتُقدّم في مساحة هادئة تناسب يومك السريع.</p>
+    <div class="hero-btns">
+      <a class="btn solid" href="#" data-demo="wa">اطلب على واتساب</a>
+      <a class="btn ghost" href="#menu">استعرض المنيو</a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section">
-    <div class="section-header">
-      <h2 class="section-title">القائمة</h2>
-      <p class="section-sub">مختارة بعناية لتناسب جميع الأذواق</p>
-    </div>
-    <div class="menu-grid">
-      <div class="menu-item">
-        <div class="item-img">إسبريسو</div>
-        <div class="item-name">إسبريسو مزدوج</div>
-        <div class="item-desc">جرعة مزدوجة من البن المختص المركز مع كrema غنية.</div>
-        <div class="item-price">اسألي على واتساب</div>
-      </div>
-      <div class="menu-item">
-        <div class="item-img">لاتيه</div>
-        <div class="item-name">لاتيه شوفان</div>
-        <div class="item-desc">إسبريسو مع حليب شوفان مبخر ورغوة ناعمة.</div>
-        <div class="item-price">اسألي على واتساب</div>
-      </div>
-      <div class="menu-item">
-        <div class="item-img">كولد بريو</div>
-        <div class="item-name">كولد بريو نترو</div>
-        <div class="item-desc">بن بارد مُنقع لمدة 18 ساعة مع تثبيت النيتروجين.</div>
-        <div class="item-price">اسألي على واتساب</div>
-      </div>
-      <div class="menu-item">
-        <div class="item-img">ساندويتش</div>
-        <div class="item-name">ساندويتش أفوكادو</div>
-        <div class="item-desc">خبز صيدري مع أفوكادو طازج، بيض مسلوق، وخردل Dijon.</div>
-        <div class="item-price">اسألي على واتساب</div>
-      </div>
-      <div class="menu-item">
-        <div class="item-img">بيغزل</div>
-        <div class="item-name">بيغزل شوكولاتة</div>
-        <div class="item-desc">بيغزل طازج مغطى بصقالة شوكولاتة داكنة.</div>
-        <div class="item-price">اسألي على واتساب</div>
-      </div>
-      <div class="menu-item">
-        <div class="item-img">سمودي</div>
-        <div class="item-name">سمودي توت أحمر</div>
-        <div class="item-desc">سمودي فراولة، توت أزرق، موز، وحليب لوز.</div>
-        <div class="item-price">اسألي على واتساب</div>
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>المنيو</h2>
+        <p>أصناف مختارة بعناية — الأسعار على واتساب.</p>
       </div>
     </div>
-  </section>
 
-  <section class="section popular">
-    <div class="section-header">
-      <h2 class="section-title">الأكثر طلباً</h2>
-      <p class="section-sub">أكثر الأصناف شعبية بين زوارنا</p>
+    <div class="group">
+      <h3>قهوة ساخنة</h3>
+      <div class="grid">
+        <article class="card">
+          <img src="img/espresso.jpg" alt="إسبريسو مزدوج" loading="lazy" width="800" height="600">
+          <div class="body">
+            <h4>إسبريسو مزدوج</h4>
+            <p>جرعة مزدوجة من بن مختص محمّص حديثًا.</p>
+            <div class="row"><span class="price">السعر على واتساب</span><a class="order" href="#" data-demo="wa" data-item="إسبريسو مزدوج">اطلب</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/latte.jpg" alt="لاتيه كلاسيكي" loading="lazy" width="800" height="600">
+          <div class="body">
+            <h4>لاتيه كلاسيكي</h4>
+            <p>إسبريسو مع حليب مبخّر ورغوة ناعمة.</p>
+            <div class="row"><span class="price">السعر على واتساب</span><a class="order" href="#" data-demo="wa" data-item="لاتيه كلاسيكي">اطلب</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/cappuccino.jpg" alt="كابتشينو" loading="lazy" width="800" height="600">
+          <div class="body">
+            <h4>كابتشينو</h4>
+            <p>توازن بين الإسبريسو والحليب والرغوة.</p>
+            <div class="row"><span class="price">السعر على واتساب</span><a class="order" href="#" data-demo="wa" data-item="كابتشينو">اطلب</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/hot-chocolate.jpg" alt="شوكولاتة ساخنة" loading="lazy" width="800" height="600">
+          <div class="body">
+            <h4>شوكولاتة ساخنة</h4>
+            <p>شوكولاتة داكنة مع حليب كامل الدسم.</p>
+            <div class="row"><span class="price">السعر على واتساب</span><a class="order" href="#" data-demo="wa" data-item="شوكولاتة ساخنة">اطلب</a></div>
+          </div>
+        </article>
+      </div>
     </div>
-    <div class="popular-grid">
-      <div class="popular-item">
-        <div class="popular-img">لاتيه شوفان</div>
-        <div class="popular-info">
-          <div class="popular-name">لاتيه شوفان</div>
-          <div class="popular-meta">حليب شوفان • إسبريسو • رغوة</div>
+
+    <div class="group">
+      <h3>قهوة باردة</h3>
+      <div class="grid">
+        <article class="card">
+          <img src="img/iced-latte.jpg" alt="لاتيه مثلج" loading="lazy" width="800" height="600">
+          <div class="body">
+            <h4>لاتيه مثلج</h4>
+            <p>إسبريسو مزدوج مع حليب مثلج وثلج مجروش.</p>
+            <div class="row"><span class="price">السعر على واتساب</span><a class="order" href="#" data-demo="wa" data-item="لاتيه مثلج">اطلب</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/cold-brew.jpg" alt="كولد بريو" loading="lazy" width="800" height="600">
+          <div class="body">
+            <h4>كولد بريو</h4>
+            <p>بن منقّع 18 ساعة ويقدّم باردًا صافيًا.</p>
+            <div class="row"><span class="price">السعر على واتساب</span><a class="order" href="#" data-demo="wa" data-item="كولد بريو">اطلب</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="group">
+      <h3>مخبوزات وحلويات</h3>
+      <div class="grid">
+        <article class="card">
+          <img src="img/croissant.jpg" alt="معجنات طازجة" loading="lazy" width="800" height="600">
+          <div class="body">
+            <h4>معجنات الفرن</h4>
+            <p>تشكيلة يومية من المعجنات الطازجة.</p>
+            <div class="row"><span class="price">السعر على واتساب</span><a class="order" href="#" data-demo="wa" data-item="معجنات الفرن">اطلب</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/cheesecake.jpg" alt="تشيز كيك فراولة" loading="lazy" width="800" height="600">
+          <div class="body">
+            <h4>تشيز كيك فراولة</h4>
+            <p>قوام كريمي مع فراولة طازجة.</p>
+            <div class="row"><span class="price">السعر على واتساب</span><a class="order" href="#" data-demo="wa" data-item="تشيز كيك فراولة">اطلب</a></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/sandwich.jpg" alt="توست أفوكادو" loading="lazy" width="800" height="600">
+          <div class="body">
+            <h4>توست أفوكادو</h4>
+            <p>خبز محمّص، أفوكادو، وبيض مسلوق.</p>
+            <div class="row"><span class="price">السعر على واتساب</span><a class="order" href="#" data-demo="wa" data-item="توست أفوكادو">اطلب</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="popular" class="popular">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>الأكثر طلبًا</h2>
+        <p>اختيارات الزوار المتكررة.</p>
+      </div>
+    </div>
+    <div class="pop-grid">
+      <figure class="pop">
+        <img src="img/latte.jpg" alt="لاتيه كلاسيكي" loading="lazy" width="900" height="675">
+        <figcaption>لاتيه كلاسيكي<small>حليب مبخّر · رغوة ناعمة</small></figcaption>
+      </figure>
+      <figure class="pop">
+        <img src="img/croissant.jpg" alt="معجنات الفرن" loading="lazy" width="900" height="675">
+        <figcaption>معجنات الفرن<small>طازجة يوميًا</small></figcaption>
+      </figure>
+      <figure class="pop">
+        <img src="img/cheesecake.jpg" alt="تشيز كيك فراولة" loading="lazy" width="900" height="675">
+        <figcaption>تشيز كيك فراولة<small>كريمي · فراولة طازجة</small></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>الموقع والساعات</h2>
+        <p>بيانات تجريبية للقالب.</p>
+      </div>
+    </div>
+    <div class="visit-grid">
+      <div class="frame">
+        <iframe title="خريطة الموقع" src="https://maps.google.com/maps?q=Riyadh%20Al%20Nakheel&z=13&output=embed" loading="lazy"></iframe>
+      </div>
+      <div>
+        <div class="info">
+          <h3>حي النخيل، الرياض</h3>
+          <p>شارع تجريبي — مخرج 9</p>
+          <p>هذا عنوان وهمي للعرض فقط.</p>
+          <div class="hours">
+            <div><span>السبت — الخميس</span><strong>7:00 ص — 11:00 م</strong></div>
+            <div><span>الجمعة</span><strong>1:00 م — 11:00 م</strong></div>
+          </div>
+        </div>
+        <div class="strip">
+          <div class="stat"><b>9</b><span>أصناف في المنيو</span></div>
+          <div class="stat"><b>2</b><span>جلسات داخلية وخارجية</span></div>
+          <div class="stat"><b>7 ص</b><span>بداية اليوم</span></div>
         </div>
       </div>
-      <div class="popular-item">
-        <div class="popular-img">كولد بريو</div>
-        <div class="popular-info">
-          <div class="popular-name">كولد بريو نترو</div>
-          <div class="popular-meta">بن بارد • نيتروجين • 18 ساعة</div>
-        </div>
-      </div>
-      <div class="popular-item">
-        <div class="popular-img">ساندويتش</div>
-        <div class="popular-info">
-          <div class="popular-name">ساندويتش أفوكادو</div>
-          <div class="popular-meta">أفوكادو • بيض • خبز صيدري</div>
-        </div>
-      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section">
-    <div class="section-header">
-      <h2 class="section-title">الموقع والساعات</h2>
-      <p class="section-sub">زورونا في قلب حي الأعمال بالرياض</p>
-    </div>
-    <div class="location">
-      <div class="loc-img">خريطة الموقع</div>
-      <div class="loc-details">
-        <h3>الملك فهد، الرياض</h3>
-        <p>شارع الملك فهد، البرج الثاني، الدور الأرضي</p>
-        <p>الرمز البريدي: 12354</p>
-        <div class="hours">
-          <div class="hours-row"><span>الأحد - الخميس:</span> <span>7:00 ص - 10:00 م</span></div>
-          <div class="hours-row"><span>الجمعة - السبت:</span> <span>8:00 ص - 11:00 م</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 كافيه النموذج — نموذج تجريبي غير رسمي.</span>
+    <span>الصور من Pexels · البيانات تجريبية بالكامل.</span>
+  </div>
+</footer>
 
-  <footer>
-    &copy; 2026 كافيه النموذج — نموذج تجريبي غير رسمي. جميع البيانات تجريبية.
-  </footer>
-</div>
+<a class="wa" href="#" data-demo="wa" aria-label="واتساب (زر تجريبي)">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-1.5-.7-2.5-1.3-3.5-3-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.5.8.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.2-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.2-1.3c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+</a>
+<div class="toast" id="toast">زر تجريبي — رقم الواتساب بيتضاف بعد الربط.</div>
 
-<a href="https://wa.me/966500000000" class="whatsapp-float" aria-label="واتساب">⚡</a>
-
+<script>
+  (function(){
+    var toast = document.getElementById('toast');
+    var timer;
+    document.querySelectorAll('[data-demo="wa"]').forEach(function(el){
+      el.addEventListener('click', function(e){
+        e.preventDefault();
+        var item = el.getAttribute('data-item');
+        toast.textContent = item
+          ? 'زر تجريبي: طلب «' + item + '» — رقم الواتساب بيتضاف بعد الربط.'
+          : 'زر تجريبي — رقم الواتساب بيتضاف بعد الربط.';
+        toast.classList.add('show');
+        clearTimeout(timer);
+        timer = setTimeout(function(){ toast.classList.remove('show'); }, 2600);
+      });
+    });
+  })();
+</script>
 </body>
 </html>

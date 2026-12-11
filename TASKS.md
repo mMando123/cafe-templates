@@ -1,13 +1,12 @@
 # مهام القوالب — 11/12/2026
 
-- [x] بناء قالب minimal — النظام — مكتمل
-- [x] بناء قالب cozy — النظام — مكتمل
-- [x] بناء قالب modern — النظام — مكتمل
-- [x] ريبو جيت محلي + كوميت — النظام — مكتمل
-- [x] ضبط remote على mMando123/cafe-templates — النظام — مكتمل
-- [ ] رفع الكود على GitHub (push) — النظام — معلّق: محتاج توكن
-- [ ] نشر minimal على Vercel — النظام — معلّق: محتاج تسجيل دخول في Vercel
-- [ ] نشر cozy على Vercel — النظام — معلّق: محتاج تسجيل دخول في Vercel
-- [ ] نشر modern على Vercel — النظام — معلّق: محتاج تسجيل دخول في Vercel
-- [ ] تحديث status.json بالروابط الحقيقية — النظام — معلّق لبعد النشر
-- [x] كتابة MORNING.md — النظام — مكتمل
+- [x] بناء قالب minimal بصور حقيقية — النظام — مكتمل
+- [x] بناء قالب cozy بصور حقيقية — النظام — مكتمل
+- [x] بناء قالب modern بصور حقيقية — النظام — مكتمل
+- [x] مراجعة محلية (360px، الصور، Lighthouse) — النظام — مكتمل
+- [x] نشر minimal على Vercel production — https://cafe-templates-minimal.vercel.app
+- [x] نشر cozy على Vercel production — https://cafe-templates-cozy.vercel.app
+- [x] نشر modern على Vercel production — https://cafe-templates-modern.vercel.app
+- [x] إنشاء ريبو GitHub عام ورفع الكود — https://github.com/mMando123/cafe-templates
+- [x] تحديث status.json بالروابط الحقيقية — مكتمل
+- [x] كتابة MORNING.md — مكتمل
